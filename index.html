@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Plumbing | Professional Plumbing Services in Austin, TX</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header */
+        header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: #2c5282;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+        
+        .logo-icon i {
+            color: white;
+            font-size: 24px;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            color: #2c5282;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        
+        nav ul li a:hover {
+            color: #2c5282;
+        }
+        
+        .call-btn {
+            background-color: #e53e3e;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .call-btn:hover {
+            background-color: #c53030;
+            transform: translateY(-3px);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 150px 0 100px;
+            margin-top: 90px;
+        }
+        
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        .rating-display {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 50px;
+            margin-bottom: 30px;
+        }
+        
+        .stars {
+            color: #FFD700;
+            margin-right: 10px;
+        }
+        
+        .rating-text {
+            font-weight: 700;
+            font-size: 1rem;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        /* Buttons */
+        .btn {
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background-color: #2c5282;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #1a365d;
+            transform: translateY(-3px);
+        }
+        
+        .btn-secondary {
+            background-color: #e53e3e;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #c53030;
+            transform: translateY(-3px);
+        }
+        
+        /* About Section */
+        .about {
+            padding: 80px 0;
+            background-color: #f9f9f9;
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .about-content h2 {
+            font-size: 2.2rem;
+            color: #2c5282;
+            margin-bottom: 20px;
+        }
+        
+        .about-text {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+        
+        .stats {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .stat-item {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            min-width: 150px;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #2c5282;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        /* Services */
+        .services {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: #2c5282;
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-top: 5px solid #2c5282;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .service-icon {
+            height: 80px;
+            background: #2c5282;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .service-icon i {
+            color: white;
+            font-size: 2.5rem;
+        }
+        
+        .service-content {
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .service-content h3 {
+            color: #2c5282;
+            margin-bottom: 15px;
+        }
+        
+        /* Owner Section */
+        .owner {
+            padding: 80px 0;
+            background-color: #f9f9f9;
+        }
+        
+        .owner-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .owner-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .owner-image img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .owner-info {
+            flex: 2;
+        }
+        
+        .owner-info h2 {
+            font-size: 2.2rem;
+            color: #2c5282;
+            margin-bottom: 20px;
+        }
+        
+        .owner-info h3 {
+            color: #e53e3e;
+            margin-bottom: 15px;
+        }
+        
+        /* Reviews */
+        .reviews {
+            padding: 80px 0;
+        }
+        
+        .reviews-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .reviews-summary {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .overall-rating {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #2c5282;
+            margin-bottom: 10px;
+        }
+        
+        .total-reviews {
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        
+        .rating {
+            color: #FFD700;
+            font-size: 1.2rem;
+        }
+        
+        .review-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            border-left: 5px solid #2c5282;
+        }
+        
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .reviewer-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #2c5282;
+            font-size: 1.2rem;
+        }
+        
+        .reviewer-info h4 {
+            margin-bottom: 5px;
+        }
+        
+        .reviewer-info .role {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .review-date {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        /* CTA */
+        .cta {
+            padding: 80px 0;
+            background: linear-gradient(rgba(44,82,130,0.9), rgba(44,82,130,0.95)), 
+                        url('https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+        }
+        
+        /* Hours Section */
+        .hours {
+            padding: 80px 0;
+            background-color: #f9f9f9;
+        }
+        
+        .hours-content {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .hours-content h2 {
+            font-size: 2.2rem;
+            color: #2c5282;
+            margin-bottom: 30px;
+        }
+        
+        .hours-list {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+        
+        .hours-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .day {
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .time {
+            color: #2c5282;
+            font-weight: 600;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-col h3 {
+            color: white;
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            color: #e53e3e;
+        }
+        
+        .contact-info {
+            list-style: none;
+        }
+        
+        .contact-info li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        
+        .contact-info i {
+            color: #e53e3e;
+            margin-top: 5px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #2c5282;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .owner-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-wrap: wrap;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            nav {
+                display: none;
+                width: 100%;
+                margin-top: 20px;
+            }
+            
+            nav.active {
+                display: block;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+            
+            .stats {
+                flex-direction: column;
+            }
+            
+            .stat-item {
+                width: 100%;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero {
+                padding: 120px 0 60px;
+                margin-top: 80px;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .about-content h2 {
+                font-size: 1.8rem;
+            }
+            
+            .cta h2 {
+                font-size: 2rem;
+            }
+            
+            .hours-content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Little Plumbing</h1>
+                        <p>Professional Plumbing Services in Austin, TX</p>
+                    </div>
+                </div>
+                
+                <div class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#owner">Meet Randy</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#hours" class="call-btn"><i class="fas fa-phone"></i> Call Now</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="rating-display">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <span class="rating-text">5.0 PERFECT RATING | GOOGLE REVIEWS | AUSTIN, TX</span>
+            </div>
+            
+            <h2>Locally Owned & Operated Plumbing Services</h2>
+            <p>Serving the Austin, TX area since 2015 with professional plumbing solutions. Specializing in indoor plumbing, commercial, remodeling, repairs and new installations.</p>
+            
+            <div class="hero-buttons">
+                <a href="#hours" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+                <a href="#services" class="btn btn-primary"><i class="fas fa-wrench"></i> Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Little Plumbing</h2>
+                <div class="about-text">
+                    <p>Little Plumbing is a locally owned and operated plumbing company specializing in indoor plumbing, commercial, remodeling, repairs and new installations. Since 2015, we have been assisting the Austin, TX area with all of their plumbing needs. We take pride in our work and are committed to providing quality service to every customer.</p>
+                    <p>Our mission is to provide reliable, professional plumbing services with a focus on customer satisfaction. We believe in doing the job right the first time and building lasting relationships with our clients.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2015</span>
+                            <span class="stat-label">Founded</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5.0</span>
+                            <span class="stat-label">Star Rating</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">Austin</span>
+                            <span class="stat-label">Service Area</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">Local</span>
+                            <span class="stat-label">Owned & Operated</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Plumbing Services</h2>
+                <p>Comprehensive plumbing solutions for residential and commercial properties in Austin, TX</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Indoor Plumbing</h3>
+                        <p>Complete indoor plumbing solutions including repairs, maintenance, and installations for residential properties.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Commercial Plumbing</h3>
+                        <p>Professional plumbing services for businesses and commercial properties throughout Austin.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Remodeling</h3>
+                        <p>Plumbing services for kitchen and bathroom remodeling projects, ensuring proper installation and functionality.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Repairs</h3>
+                        <p>Comprehensive plumbing repair services for leaks, pipes, fixtures, and other plumbing issues.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plus-square"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>New Installations</h3>
+                        <p>Professional installation of new plumbing systems, fixtures, and appliances for residential and commercial properties.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Water Heater Services</h3>
+                        <p>Installation, repair, and replacement of traditional and tankless water heaters for maximum efficiency.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Owner Section -->
+    <section class="owner" id="owner">
+        <div class="container">
+            <div class="owner-content">
+                <div class="owner-image">
+                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Randy - Little Plumbing Owner">
+                </div>
+                
+                <div class="owner-info">
+                    <h2>Meet Randy</h2>
+                    <h3>Owner & Lead Plumber</h3>
+                    <p>Randy is the owner and lead plumber at Little Plumbing. With years of experience in the plumbing industry, he has built a reputation for being thorough, safety-focused, and dedicated to doing the job right.</p>
+                    <p>As a neighborhood favorite for plumbing, Randy takes the time to educate his customers, answer all their questions, and ensure they understand how their plumbing systems work. His attention to detail and commitment to quality workmanship sets him apart from other plumbing companies.</p>
+                    <p>Randy believes in treating every customer with respect and providing honest, reliable service. He takes pride in being a locally owned and operated business serving the Austin community since 2015.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-title">
+                <h2>Customer Reviews</h2>
+                <p>Rated 5.0/5 stars on Google from satisfied customers in Austin</p>
+            </div>
+            
+            <div class="reviews-summary">
+                <div class="overall-rating">5.0</div>
+                <div class="total-reviews">Perfect Google Rating</div>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p style="margin-top: 20px; color: #666; font-style: italic;">"Little Plumbing is a locally owned and operated plumbing company specializing in indoor plumbing, commercial, remodeling, repairs and new installations. Since 2015, we have been assisting the Austin, TX area with all of their plumbing needs. Call today for more information!"</p>
+            </div>
+            
+            <div class="reviews-container">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <div class="reviewer-img">CC</div>
+                            <div class="reviewer-info">
+                                <h4>Christine Canaria</h4>
+                                <div class="role">5 Reviews</div>
+                            </div>
+                        </div>
+                        <div class="review-date">a year ago</div>
+                    </div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>I learned about Randy from a review I read on Next Door. It was just a single review, but the quality of the review was very good and there is something to be said for service that compels someone to sing praises. Randy returned my calls in a reasonable time frame. His prices are extremely reasonable and he explained all the possibilities of where our toilet seal may have failed. He was very quick, clean, and polite. He'll definitely be our first consideration for future plumbing projects.</p>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <div class="reviewer-img">DR</div>
+                            <div class="reviewer-info">
+                                <h4>Donna Rose</h4>
+                                <div class="role">5 Reviews</div>
+                            </div>
+                        </div>
+                        <div class="review-date">a year ago</div>
+                    </div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>Randy came very highly recommended by nearby neighbors. I decided to hire Randy out of the 3 plumbing companies I got quotes and an assessment from for a new water heater. Randy was so thorough and focused on safety, and he cared about the job being done right in terms of my needs.</p>
+                    <p>He pointed out several important things the 2 other companies either didn't notice or didn't bother to point out to me. He was very patient and asking all my questions and went out of his way to educate me and help me really understand how things worked.</p>
+                    <p>He also inspected several things, In the attic and outside, that the other two companies did not choose to do. I can definitely see how he got to be a neighborhood favorite for plumbing. Randy is a nice, considerate fellow, and he will be on speed-dial for my future plumbing needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section class="hours" id="hours">
+        <div class="container">
+            <div class="hours-content">
+                <h2>Business Hours</h2>
+                <ul class="hours-list">
+                    <li>
+                        <span class="day">Monday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </li>
+                    <li>
+                        <span class="day">Tuesday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </li>
+                    <li>
+                        <span class="day">Wednesday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </li>
+                    <li>
+                        <span class="day">Thursday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </li>
+                    <li>
+                        <span class="day">Friday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </li>
+                    <li>
+                        <span class="day">Saturday</span>
+                        <span class="time">By Appointment</span>
+                    </li>
+                    <li>
+                        <span class="day">Sunday</span>
+                        <span class="time">Emergency Service Only</span>
+                    </li>
+                </ul>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+                    <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-alt"></i> Schedule Service</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Need Professional Plumbing Services in Austin?</h2>
+            <p>Contact Little Plumbing for reliable, locally owned plumbing solutions. Serving Austin, TX since 2015 with quality workmanship and excellent customer service.</p>
+            <div class="hero-buttons">
+                <a href="#hours" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+                <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-alt"></i> Schedule Service</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Little Plumbing</h3>
+                    <p>Locally owned and operated plumbing company serving Austin, TX since 2015. Specializing in indoor plumbing, commercial, remodeling, repairs and new installations.</p>
+                    <div style="margin-top: 20px;">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span style="color: #ccc; margin-left: 10px;">5.0 Perfect Rating</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#owner">Meet Randy</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#hours">Business Hours</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Indoor Plumbing</a></li>
+                        <li><a href="#services">Commercial Plumbing</a></li>
+                        <li><a href="#services">Remodeling</a></li>
+                        <li><a href="#services">Repairs</a></li>
+                        <li><a href="#services">New Installations</a></li>
+                        <li><a href="#services">Water Heater Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>Call Now for Service</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Hours: Opens 8:00 AM</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Serving Austin, TX<br>and Surrounding Areas</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-star"></i>
+                            <span>5.0 Google Rating<br>Perfect Score</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Little Plumbing. All rights reserved. | Locally Owned & Operated Plumbing Services in Austin, TX</p>
+                <p style="margin-top: 10px; font-size: 0.8rem;">Serving Austin, TX since 2015 | Specializing in indoor plumbing, commercial, remodeling, repairs and new installations</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            mainNav.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 768) {
+                    mainNav.classList.remove('active');
+                }
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Simple animation for service cards
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px)';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+        
+        // Add actual phone number to call buttons (business owner can update this)
+        const callButtons = document.querySelectorAll('a[href="#hours"], .call-btn, .btn-secondary');
+        callButtons.forEach(button => {
+            if(button.classList.contains('call-btn') || button.textContent.includes('Call Now')) {
+                // Business owner should replace this with actual number: +1 512-962-5828
+                button.setAttribute('href', 'tel:+15129625828');
+            }
+        });
+    </script>
+</body>
+</html>
